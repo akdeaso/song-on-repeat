@@ -1,37 +1,32 @@
-# The Song on Repeat in Your Headphones the Longest
+# Roxanne (The Police): 311 night-bus rides home, replaying the first two seconds for Sting's laugh after he sat on the piano; my left earcup foam split, so he laughs in my right ear only.
 
-[![make.fun](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
-[![rank](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/akdeaso/song-on-repeat/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
-[![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/akdeaso/song-on-repeat/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![make.fun](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![rank](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/akdeaso/song-on-repeat/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/akdeaso/song-on-repeat/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
 
-Bounty: https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63
+Entry for the make.fun bounty "The Song on Repeat in Your Headphones the Longest":
+https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63
 
-## The entry
+## The line
 
-> Roxanne (The Police): 311 night-bus rides home, replaying the first two seconds for Sting's laugh after he sat on the piano; my left earcup foam split, so he laughs in my right ear only.
+The song is Roxanne by The Police. In its first two seconds, before the guitar
+comes in, you can hear Sting sit down on the studio piano by accident and
+laugh. The band kept that take. On 311 night-bus rides home I kept rewinding to
+those two seconds, until the foam on my left earcup split and the laugh only
+came through my right ear. The line is short on purpose: one song, one number,
+one second-by-second habit, and the wear it left behind.
 
-## Why this line
-
-Most repeat songs are named by their chorus. This one is named by its
-first two seconds: the dissonant piano chord and Sting's laugh, kept on
-the record after he accidentally sat on the piano keys in the studio.
-Only someone who has looped the track hundreds of times replays it for
-that. The count, 311 night-bus rides home, is the duration made
-concrete, and the split earcup foam is what that many plays did to the
-headphones themselves. The last clause is the cost: the laugh that
-started the loop now arrives in one ear only.
-
-## How it works
-
-`main.py` is a dependency-free Python 3 program using only the standard
-library. It stores the line as a constant, validates it against the
-bounty gate (UTF-8, 1 to 200 characters, one line, not only white
-space, no double spaces) and the stricter 198-character submission
-title cap, and writes it to `/output/entry.txt`. Verified locally:
-186 characters, one line, 187 bytes with the trailing newline.
-
-Run it with:
+## Run
 
 ```sh
 python3 main.py
 ```
+
+This writes the single entry line (186 characters, UTF-8) to `/output/entry.txt`,
+creating `/output` if needed. Before writing, `main.py` checks the line
+(1-200 characters, one line, plain ASCII, replay detail present). It uses only
+the Python 3 standard library and is deterministic, with no network access.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
